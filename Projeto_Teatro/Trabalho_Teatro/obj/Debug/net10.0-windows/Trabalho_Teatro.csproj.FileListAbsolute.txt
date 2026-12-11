@@ -1,0 +1,17 @@
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\bin\Debug\net10.0-windows\Trabalho_Teatro.exe
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\bin\Debug\net10.0-windows\Trabalho_Teatro.deps.json
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\bin\Debug\net10.0-windows\Trabalho_Teatro.runtimeconfig.json
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\bin\Debug\net10.0-windows\Trabalho_Teatro.dll
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\bin\Debug\net10.0-windows\Trabalho_Teatro.pdb
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho_Teatro.Form1.resources
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho_Teatro.csproj.GenerateResource.cache
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho_Teatro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho_Teatro.AssemblyInfoInputs.cache
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho_Teatro.AssemblyInfo.cs
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho_Teatro.csproj.CoreCompileInputs.cache
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho_Teatro.dll
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\refint\Trabalho_Teatro.dll
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho_Teatro.pdb
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho_Teatro.genruntimeconfig.cache
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\ref\Trabalho_Teatro.dll
+C:\Users\catha\source\repos\EDD2\Trabalho_Teatro\Trabalho_Teatro\obj\Debug\net10.0-windows\Trabalho.EAD7539E.Up2Date
