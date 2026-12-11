@@ -1,0 +1,15 @@
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\bin\Debug\net10.0\Projeto_Vendedores.exe
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\bin\Debug\net10.0\Projeto_Vendedores.deps.json
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\bin\Debug\net10.0\Projeto_Vendedores.runtimeconfig.json
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\bin\Debug\net10.0\Projeto_Vendedores.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\bin\Debug\net10.0\Projeto_Vendedores.pdb
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\Projeto_Vendedores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\Projeto_Vendedores.AssemblyInfoInputs.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\Projeto_Vendedores.AssemblyInfo.cs
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\Projeto_Vendedores.csproj.CoreCompileInputs.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\Projeto_Vendedores.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\refint\Projeto_Vendedores.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\Projeto_Vendedores.pdb
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\Projeto_Vendedores.genruntimeconfig.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\ref\Projeto_Vendedores.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Vendedores\Projeto_Vendedores\obj\Debug\net10.0\Projeto_.184DEE0A.Up2Date
