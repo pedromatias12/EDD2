@@ -1,0 +1,15 @@
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\bin\Debug\net10.0\Trabalho_Locacao.exe
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\bin\Debug\net10.0\Trabalho_Locacao.deps.json
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\bin\Debug\net10.0\Trabalho_Locacao.runtimeconfig.json
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\bin\Debug\net10.0\Trabalho_Locacao.dll
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\bin\Debug\net10.0\Trabalho_Locacao.pdb
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\Trabalho_Locacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\Trabalho_Locacao.AssemblyInfoInputs.cache
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\Trabalho_Locacao.AssemblyInfo.cs
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\Trabalho_Locacao.csproj.CoreCompileInputs.cache
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\Trabalho_Locacao.dll
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\refint\Trabalho_Locacao.dll
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\Trabalho_Locacao.pdb
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\Trabalho_Locacao.genruntimeconfig.cache
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\ref\Trabalho_Locacao.dll
+C:\Users\catha\source\repos\EDD2\Trabalho_Locacao\Trabalho_Locacao\obj\Debug\net10.0\Trabalho.39CEB9CD.Up2Date
