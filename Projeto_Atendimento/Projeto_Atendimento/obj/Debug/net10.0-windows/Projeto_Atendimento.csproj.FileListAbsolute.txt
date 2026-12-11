@@ -1,0 +1,17 @@
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\bin\Debug\net10.0-windows\Projeto_Atendimento.exe
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\bin\Debug\net10.0-windows\Projeto_Atendimento.deps.json
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\bin\Debug\net10.0-windows\Projeto_Atendimento.runtimeconfig.json
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\bin\Debug\net10.0-windows\Projeto_Atendimento.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\bin\Debug\net10.0-windows\Projeto_Atendimento.pdb
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_Atendimento.Form1.resources
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_Atendimento.csproj.GenerateResource.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_Atendimento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_Atendimento.AssemblyInfoInputs.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_Atendimento.AssemblyInfo.cs
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_Atendimento.csproj.CoreCompileInputs.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_Atendimento.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\refint\Projeto_Atendimento.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_Atendimento.pdb
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_Atendimento.genruntimeconfig.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\ref\Projeto_Atendimento.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Atendimento\Projeto_Atendimento\obj\Debug\net10.0-windows\Projeto_.4B09E5F0.Up2Date
