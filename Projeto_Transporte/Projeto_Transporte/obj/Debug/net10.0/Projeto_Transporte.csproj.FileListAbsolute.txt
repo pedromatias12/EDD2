@@ -1,0 +1,15 @@
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\Projeto_Transporte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\Projeto_Transporte.AssemblyInfoInputs.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\Projeto_Transporte.AssemblyInfo.cs
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\Projeto_Transporte.csproj.CoreCompileInputs.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\bin\Debug\net10.0\Projeto_Transporte.exe
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\bin\Debug\net10.0\Projeto_Transporte.deps.json
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\bin\Debug\net10.0\Projeto_Transporte.runtimeconfig.json
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\bin\Debug\net10.0\Projeto_Transporte.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\bin\Debug\net10.0\Projeto_Transporte.pdb
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\Projeto_Transporte.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\refint\Projeto_Transporte.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\Projeto_Transporte.pdb
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\Projeto_Transporte.genruntimeconfig.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\ref\Projeto_Transporte.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Transporte\Projeto_Transporte\obj\Debug\net10.0\Projeto_.0713F470.Up2Date
