@@ -1,0 +1,17 @@
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\bin\Debug\net10.0-windows\Projeto_Agenda.exe
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\bin\Debug\net10.0-windows\Projeto_Agenda.deps.json
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\bin\Debug\net10.0-windows\Projeto_Agenda.runtimeconfig.json
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\bin\Debug\net10.0-windows\Projeto_Agenda.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\bin\Debug\net10.0-windows\Projeto_Agenda.pdb
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_Agenda.Form1.resources
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_Agenda.csproj.GenerateResource.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_Agenda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_Agenda.AssemblyInfoInputs.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_Agenda.AssemblyInfo.cs
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_Agenda.csproj.CoreCompileInputs.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_Agenda.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\refint\Projeto_Agenda.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_Agenda.pdb
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_Agenda.genruntimeconfig.cache
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\ref\Projeto_Agenda.dll
+C:\Users\catha\source\repos\EDD2\Projeto_Agenda\Projeto_Agenda\obj\Debug\net10.0-windows\Projeto_.58F20496.Up2Date
